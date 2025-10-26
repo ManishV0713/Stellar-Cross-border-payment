@@ -65,7 +65,6 @@ BlockChain_AP/
     │   │   ├── Trustline.js
     │   │   ├── FundRecipient.js
     │   │   ├── SendPayment.js
-    │   │   └── Dashboard.js     # Enhanced UI (Sender + Receiver view)
     │   └── App.js
     ├── package.json
 ```
